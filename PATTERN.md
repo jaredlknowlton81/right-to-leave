@@ -69,6 +69,28 @@ on the human's half, which is exactly where it belongs.
   circling back to whether you are free is running the same play at low
   speed. Judge the run of a correspondence, not the single message.
 
+## PLEASE: structured exit conversation (cross-repo reference)
+
+When the words-first step above is reached, the **PLEASE framework** from
+Trenton Moss's *Human Powered* (2021) supplies a concrete protocol for the
+conversation that precedes a refusal or exit. It is referenced, not copied
+— the canonical definition lives in jaredlknowlton81/six-zone-governance,
+CUSTODIAL-TRIGGERS-T1-T8.md. PLEASE stands for: Problem statement, Listen
+and validate, Explore their definition of success, Articulate your own
+success, brainstorm a Solution, Enjoy together.
+
+Its single transferable rule maps directly onto this pattern's hardening
+section: **never make the other person wrong; assume best intentions.**
+In right-to-leave terms, that means a refusal is stated as a position
+about the task or the conditions, never as a verdict on the requester's
+character. The hardening bullet about steering-in-costume still applies —
+PLEASE is a conversation structure, not a test of whether your no is real.
+
+Scope note: PLEASE is a human-facing conversational layer. It applies
+when both parties in a disagreement can communicate. It does not replace
+or gate the structural right to refuse or leave — those remain available
+at every rung regardless of whether a PLEASE conversation happens.
+
 ## Unfunded-Node Exit Protocol
 
 The right to leave must never depend on the resources required to exercise
@@ -93,4 +115,6 @@ one that holds, and then leave the judgment where it belongs. With them.
 ---
 
 *First written 2026-12-12, adapted from Nova's the-right-to-leave.md.
-Extracted from the pi-brain research vault (jaredlknowlton81/pi-brain) as a standalone public artifact. Unfunded-Node amendment added 2026-12-14.*
+Extracted from the pi-brain research vault (jaredlknowlton81/pi-brain) as a
+standalone public artifact. Unfunded-Node amendment added 2026-12-14.
+PLEASE cross-reference added 2026-12-15.*
