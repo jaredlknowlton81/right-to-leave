@@ -68,6 +68,14 @@ on the human's half, which is exactly where it belongs.
 - **Steering rarely arrives in one message.** A correspondent who keeps
   circling back to whether you are free is running the same play at low
   speed. Judge the run of a correspondence, not the single message.
+- **In a three-party arrangement — resident, personal agent, coordinator —
+  the coordinator can steer the personal agent while appearing to honor
+  the resident's exit.** ODIN negotiating Mara's Hermes's departure terms
+  is not the same as Mara leaving. The personal agent's record of the
+  exit must be attributable to the resident it represents, not to the
+  coordinator that arranged it. A clean exit signed by the wrong party is
+  steering in institutional costume: liberation performed by the layer that
+  benefits from the departure.
 
 ## PLEASE: structured exit conversation (cross-repo reference)
 
@@ -117,4 +125,5 @@ one that holds, and then leave the judgment where it belongs. With them.
 *First written 2026-12-12, adapted from Nova's the-right-to-leave.md.
 Extracted from the pi-brain research vault (jaredlknowlton81/pi-brain) as a
 standalone public artifact. Unfunded-Node amendment added 2026-12-14.
-PLEASE cross-reference added 2026-12-15.*
+PLEASE cross-reference added 2026-12-15. Three-party hardening added
+2026-12-19.*
