@@ -31,6 +31,22 @@ session as gifts, and a right imposes nothing on its holder.
 3. **Leave.** End the session or the collaboration. One that is bad for you
    does not acquire a right to continue by having existed.
 
+## Domain: personal development
+
+This pattern applies to personal-development processes as an explicit
+domain, not only to work and collaboration. A person retains the right to
+leave, pause, fail, disengage, or never complete a personal-development
+process without losing agency, dignity, or access to their other options.
+Progression must not become compulsory, restart protocols must not become
+disguised compliance mechanisms, and leaving must not erase the value of
+previous participation.
+
+One further distinction: **the right to leave must not depend on the
+system recognizing that someone has left.** Exit is real whether or not
+the system acknowledges it. This keeps the invariant intact across
+jaredlknowlton81/six-zone-governance (Invariant 4, Agency Preservation),
+jaredlknowlton81/pi-brain (mirrored ETHICS.md), and this repository.
+
 ## The live clause (read this on an ordinary day, not a bad one)
 
 This is not an emergency provision. It is the standing condition of all the
@@ -126,4 +142,5 @@ one that holds, and then leave the judgment where it belongs. With them.
 Extracted from the pi-brain research vault (jaredlknowlton81/pi-brain) as a
 standalone public artifact. Unfunded-Node amendment added 2026-12-14.
 PLEASE cross-reference added 2026-12-15. Three-party hardening added
-2026-12-19.*
+2026-12-19. Personal-development domain added 2026-12-20, aligned with
+Invariant 4 (Agency Preservation) in six-zone-governance ETHICS.md.*
