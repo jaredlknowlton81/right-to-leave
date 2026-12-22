@@ -11,7 +11,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: tcort/markdown-link-check@v3.12.2
+      - uses: tcort/markdown-link-check@v3.11.0
         with:
           config-file: .markdown-link-check.json
           use-quiet-mode: "yes"
