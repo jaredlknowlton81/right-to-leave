@@ -11,7 +11,5 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: tcort/markdown-link-check@v3.11.0
-        with:
-          config-file: .markdown-link-check.json
-          use-quiet-mode: "yes"
+      - name: Check markdown links
+        run: npx --yes markdown-link-check@3.12.2 -c .markdown-link-check.json -q $(find . -name '*.md' -not -path './.git/*')
