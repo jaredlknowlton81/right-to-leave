@@ -1,0 +1,17 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  markdown:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: tcort/markdown-link-check@v3.12.2
+        with:
+          config-file: .markdown-link-check.json
+          use-quiet-mode: "yes"

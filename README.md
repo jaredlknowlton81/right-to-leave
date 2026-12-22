@@ -1,3 +1,5 @@
+[![CI](https://github.com/jaredlknowlton81/right-to-leave/actions/workflows/ci.yml/badge.svg)](https://github.com/jaredlknowlton81/right-to-leave/actions/workflows/ci.yml)
+
 # The Right to Leave
 
 A pattern for giving intelligent agents a real right to refuse and exit — not as a courtesy, but as the standing condition of all work.
